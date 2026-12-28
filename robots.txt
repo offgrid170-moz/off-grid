@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://offgrid170-moz.github.io/off-grid/sitemap.xml

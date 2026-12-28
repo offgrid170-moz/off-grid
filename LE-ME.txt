@@ -1,0 +1,47 @@
+OFF GRID MZ — WEBSITE
+
+IDENTIFICAÇÃO DIGITAL
+- Nome visual da marca: OFF GRID
+- Identificador de pesquisa: OFF GRID MZ
+- Repositório: offgrid170-moz/off-grid
+- URL GitHub Pages preparada: https://offgrid170-moz.github.io/off-grid/
+
+ESTRUTURA
+- index.html: página principal, conteúdo e SEO on-page
+- css/style.css: estilos e responsividade
+- js/script.js: menu e animações
+- assets/images/: fotografias optimizadas das peças
+- robots.txt e sitemap.xml: preparados para o URL GitHub Pages acima
+
+IMAGENS
+- product-01.webp a product-04.webp: fotografias anteriores
+- product-05.webp: Stance Social BMW (nova)
+- product-06.webp: Feliz Ano Novo 2027 (nova)
+- A captura de ecrã da conta GitHub não foi colocada na galeria.
+- As novas fotografias foram convertidas para WebP; a foto BMW foi cortada para retirar as barras e controlos da captura.
+
+SEO IMPLEMENTADO
+- Título e descrição com OFF GRID MZ e T-shirts personalizadas em Moçambique.
+- Canonical, Open Graph e Twitter Card com URL absoluto.
+- Dados estruturados Organization com alternateName OFF GRID MZ.
+- robots.txt e sitemap.xml apontam para o endereço GitHub Pages do repositório.
+
+PUBLICAÇÃO
+1. Extrai o ZIP e entra na pasta off-grid.
+2. Carrega os ficheiros e pastas que estão DENTRO de off-grid directamente para a raiz do repositório offgrid170-moz/off-grid (index.html deve ficar visível logo na primeira página do separador Code; não deixes tudo dentro de uma subpasta off-grid).
+3. No GitHub, abre Settings > Pages.
+4. Em Build and deployment, escolhe Deploy from a branch.
+5. Selecciona a branch principal (normalmente main) e a pasta /(root).
+6. Guarda e aguarda a publicação.
+7. Confirma que o endereço https://offgrid170-moz.github.io/off-grid/ abre correctamente.
+8. Só depois de confirmar a publicação, submete o sitemap no Google Search Console e pede a indexação da página.
+
+NOTA SOBRE O DOMÍNIO
+Como o repositório chama-se off-grid e não offgrid170-moz.github.io, o endereço padrão é um Project site e inclui /off-grid/.
+Se mudares o nome do repositório ou configurares um domínio personalizado, canonical, sitemap, robots.txt e URLs sociais terão de ser actualizados.
+
+CONTACTOS
+WhatsApp: +258 870 204 282
+Instagram: https://www.instagram.com/off_grid.mz/
+
+Não foram inventados preços, tamanhos, stock, prazos, endereço físico ou condições de entrega.
